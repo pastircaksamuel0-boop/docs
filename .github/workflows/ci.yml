@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, add-python-mqtt-example]
   pull_request:
 
 permissions:
